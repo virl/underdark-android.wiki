@@ -1,3 +1,1 @@
 Underdark Wiki
-
-[Russian Description]
